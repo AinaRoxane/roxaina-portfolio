@@ -39,14 +39,14 @@ export default function Projects() {
                   src={project.image}
                   alt={`Screenshot ${project.company}`}
                 />
-                <div className="flex justify-between items-end border-b border-gray-200 pb-3">
+                <div className="flex justify-between items-end gap-4 border-b border-gray-200 pb-3">
                   <h4 className="text-2xl font-display font-bold">
                     {project.title}
                   </h4>
-                  {linkProps ? (
+                  {linkProps && (
                     <a
                       {...linkProps}
-                      className="text-blue-600 hover:text-blue-800 transition-colors font-medium text-sm flex items-center gap-1"
+                      className="shrink-0 text-blue-600 hover:text-blue-800 transition-colors font-medium text-sm flex items-center gap-1"
                     >
                       Voir le projet
                       <svg
@@ -63,16 +63,19 @@ export default function Projects() {
                         />
                       </svg>
                     </a>
-                  ) : (
-                    <span className="text-blue-600 hover:text-blue-800 transition-colors font-medium text-sm flex items-center gap-1">
-                      Voir le projet
-                    </span>
                   )}
                 </div>
                 <div className="text-gray-600 text-sm space-y-4">
                   {project.description.map((paragraph, i) => (
                     <p key={i}>{paragraph}</p>
                   ))}
+                  {project.highlights && project.highlights.length > 0 && (
+                    <ul className="space-y-2 list-disc list-outside ml-4 marker:text-gray-400">
+                      {project.highlights.map((highlight, i) => (
+                        <li key={i}>{highlight}</li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
                 <div className="mt-4 flex flex-wrap gap-2">
                   {project.tech.map((tech) => (
@@ -95,37 +98,43 @@ export default function Projects() {
                     </h3>
                     <ul className="space-y-3 text-sm text-gray-500 list-disc list-outside ml-4 marker:text-gray-400">
                       <li>
-                        <a
-                          href={project.why.href}
-                          className="hover:text-black transition-colors underline decoration-gray-300 underline-offset-4"
-                        >
-                          {project.why.label}
-                        </a>
+                        {project.why.href ? (
+                          <a
+                            href={project.why.href}
+                            className="hover:text-black transition-colors underline decoration-gray-300 underline-offset-4"
+                          >
+                            {project.why.label}
+                          </a>
+                        ) : (
+                          project.why.label
+                        )}
                       </li>
                     </ul>
                   </div>
                 )}
-                <div className="mt-auto">
-                  <a
-                    href={project.url}
-                    className="inline-flex ml-auto justify-end items-center gap-2 bg-blue-600 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-blue-700 transition-colors"
-                  >
-                    <svg
-                      className="w-4 h-4"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
+                {project.url && (
+                  <div className="mt-auto">
+                    <a
+                      href={project.url}
+                      className="inline-flex ml-auto justify-end items-center gap-2 bg-blue-600 text-white px-4 py-2.5 rounded-lg text-sm font-medium hover:bg-blue-700 transition-colors"
                     >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth="2"
-                        d="M3 3h6v6H3zM15 15h6v6h-6zM15 3h6v6h-6zM9 6h6M6 9v6h9v-6"
-                      />
-                    </svg>
-                    Voir l'architecture
-                  </a>
-                </div>
+                      <svg
+                        className="w-4 h-4"
+                        fill="none"
+                        stroke="currentColor"
+                        viewBox="0 0 24 24"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          strokeWidth="2"
+                          d="M3 3h6v6H3zM15 15h6v6h-6zM15 3h6v6h-6zM9 6h6M6 9v6h9v-6"
+                        />
+                      </svg>
+                      Voir l&apos;architecture
+                    </a>
+                  </div>
+                )}
               </div>
             </article>
           );
