@@ -6,6 +6,7 @@ export interface Experience {
   bullets: string[];
   image?: string;
   why?: { label: string; href: string };
+  url: string;
 }
 
 export const experienceData: Experience[] = [
@@ -21,5 +22,6 @@ export const experienceData: Experience[] = [
       "Contribué au product-market fit via des analyses de marché, une refonte complète de l'UI, et une pitch présenté comme finaliste aux POESAM 2026.",
     ],
     why: { label: "Parier sur la data en Afrique", href: "#" },
+    url:"https://e-fanamby-vitrine.run.place/fr",
   },
 ];

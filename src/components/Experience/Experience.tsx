@@ -40,7 +40,7 @@ export default function Experience() {
                   {entry.title}
                 </h4>
                 <a
-                  href="#"
+                  href={entry.url}
                   className="text-blue-600 hover:text-blue-800 transition-colors font-medium text-sm flex items-center gap-1"
                 >
                   Voir le projet
