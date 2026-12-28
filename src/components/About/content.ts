@@ -15,12 +15,17 @@ export const aboutContent = {
         href: "https://www.linkedin.com/company/e-fanamby/posts/?feedView=all",
       },
       {
-        text: ", j'allie analyse de données et ingénierie logicielle pour bâtir la future plateforme d'analytique sportive du continent. En parallèle, je développe Mijery, un écosystème de briques partagées (identité, médias), et Chronicles MG, une maison pour les histoires malgaches.",
+        text: ", j'allie analyse de données et ingénierie logicielle pour bâtir la future plateforme d'analytique sportive du continent.",
       },
     ],
     [
       {
-        text: "Je conçois des systèmes où la confiance compte (identité, paiements, données) et j'écris des histoires. Les deux obéissent à la même règle : ",
+        text: "En parallèle, je développe Mijery, un écosystème de briques partagées , et Chronicles MG, un foyer pour les histoires malgaches.",
+      },
+    ],
+    [
+      {
+        text: "En bref, je conçois des systèmes où la confiance compte (identité, paiements, données) et j'écris des histoires. Les deux obéissent à la même règle : ",
       },
       {
         text: "on ne construit bien que ce qui tient debout dans le réel.",
@@ -30,12 +35,12 @@ export const aboutContent = {
   ],
   bullets: [
     {
-      label: "Vous recrutez ? ",
-      text: "Je développe des applications web et plateformes SaaS, du modèle de données à l'expérience utilisateur. J'aime autant résoudre les problèmes techniques que comprendre le produit dans son ensemble.",
-    },
-    {
       label: "Vous avez un projet ?",
       text: "Je peux vous accompagner dans sa conception et son développement, de ses premières fondations jusqu'à sa mise en production.",
+    },
+    {
+      label: "Vous recrutez ? ",
+      text: "Je développe des applications web et plateformes SaaS, du modèle de données à l'expérience utilisateur. J'aime autant résoudre les problèmes techniques que comprendre le produit dans son ensemble.",
     },
     {
       label: "Vous investissez ?",
