@@ -27,10 +27,10 @@ export const projectsData: Project[] = [
       "Isole chaque produit et ses administrateurs, pour faire grandir l’écosystème sans mélanger les accès."
     ],
     tech: [
-      "Java 21",
-      "Spring Boot 3.5",
+      "Java",
+      "Spring Boot",
       "Spring Authorization Server",
-      "Spring Security 6",
+      "Spring Security",
       "OAuth 2.0",
       "OpenID Connect",
       "PKCE",
@@ -54,25 +54,24 @@ export const projectsData: Project[] = [
     title: "Nos histoires, sans frontières",
     image: "/images/chronicles-mg.png",
     description: [
-      "Une plateforme malgache de publication et de monétisation de webnovels et webcomics, avec paiements mobiles locaux.",
+      "Une plateforme malgache de publication et de monétisation de romans et bandes dessinées, avec paiements mobiles locaux.",
     ],
     highlights: [
-      "Permet de publier et lire des webnovels et webcomics en malgache, français et anglais, pour donner aux histoires d’ici un espace à elles.",
-      "Rémunère les auteurs (70 % des ventes, 95 % des dons) via MVola, Orange Money, Airtel Money ou carte, pour que créer puisse rapporter.",
+      "Permet de publier et lire en malgache, français et anglais, pour donner aux histoires d’ici un espace à elles.",
+      "Rémunère les auteurs (70 % des ventes, 100 % des dons) via MVola, Orange Money, Airtel Money ou carte, pour que créer puisse rapporter.",
       "Trace l’argent dans un grand livre en partie double, parce que les créateurs doivent pouvoir faire confiance à chaque ariary."
     ],
     tech: [
-      "Java 21",
-      "Spring Boot 3.5",
+      "Java",
+      "Spring Boot",
       "Spring Security / OAuth2 Resource Server",
       "PostgreSQL",
       "Liquibase",
       "MapStruct",
-      "Next.js 16",
-      "React 19",
-      "MUI 9",
+      "Next.js",
+      "React",
       "TypeScript",
-      "Papi (MVola/Orange/Airtel/BRED)",
+      "MVola/Orange/Airtel/Visa",
       "Double-entry Ledger",
     ],
     why: {
@@ -94,8 +93,8 @@ export const projectsData: Project[] = [
       "Génére des variantes WebP (320 / 640 / 1080 / 1600 px) en plusieurs tailles, pour servir à chaque écran une image adaptée et plus légère.",
     ],
     tech: [
-      "Java 21",
-      "Spring Boot 3.5",
+      "Java",
+      "Spring Boot",
       "PostgreSQL",
       "Liquibase",
       "libvips",
@@ -104,7 +103,7 @@ export const projectsData: Project[] = [
       "Multi-tenant",
     ],
     why: {
-      label: "Remplacer Cloudinary : images auto-hébergées, contenus payants protégés",
+      label: "Images auto-hébergées : protéger les contenus et réduire les coûts",
     },
   },
 ];
