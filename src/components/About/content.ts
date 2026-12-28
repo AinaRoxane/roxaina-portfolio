@@ -15,12 +15,12 @@ export const aboutContent = {
         href: "https://www.linkedin.com/company/e-fanamby/posts/?feedView=all",
       },
       {
-        text: ", j'allie analyse de données et ingénierie logicielle pour bâtir la future plateforme d'analytique sportive du continent.",
+        text: ", j'allie analyse de données et ingénierie logicielle pour bâtir la future plateforme d'analytique sportive du continent. En parallèle, je développe Mijery, un écosystème de briques partagées (identité, médias), et Chronicles MG, une maison pour les histoires malgaches.",
       },
     ],
     [
       {
-        text: "Je conçois des systèmes où la confiance compte (identité, paiements, pipelines de données) et j'écris des histoires. Les deux obéissent à la même règle : ",
+        text: "Je conçois des systèmes où la confiance compte (identité, paiements, données) et j'écris des histoires. Les deux obéissent à la même règle : ",
       },
       {
         text: "on ne construit bien que ce qui tient debout dans le réel.",
@@ -30,20 +30,20 @@ export const aboutContent = {
   ],
   bullets: [
     {
-      label: "Si vous recrutez :",
-      text: "full-stack de la base de données à l'interface (Spring Boot, Next.js, PostgreSQL), avec une vraie vision produit. Disponible en remote.",
+      label: "Vous recrutez ? ",
+      text: "Je développe des applications web et plateformes SaaS, du modèle de données à l'expérience utilisateur. J'aime autant résoudre les problèmes techniques que comprendre le produit dans son ensemble.",
     },
     {
-      label: "Si vous lisez :",
-      text: "Chronicles MG est une maison pour les webnovels et webcomics malgaches, et pour mes propres univers (A stale price, Ariary, RN7, etc).",
+      label: "Vous avez un projet ?",
+      text: "Je peux vous accompagner dans sa conception et son développement, de ses premières fondations jusqu'à sa mise en production.",
     },
     {
-      label: "Si vous investissez :",
+      label: "Vous investissez ?",
       text: "Mijery ID et Chronicles sont des briques d'infrastructure partagée, sur un marché où presque tout reste à construire.",
     },
     {
-      label: "Si vous construisez :",
-      text: "parlons. Je cherche des équipes qui font des choses qui comptent.",
+      label: "Vous souhaitez collaborer ?",
+      text: "Je suis ouverte aux rencontres, aux partenariats et aux idées ambitieuses.",
     },
   ],
 } as const;
