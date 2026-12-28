@@ -86,11 +86,11 @@ export const projectsData: Project[] = [
     category: "Média & Stockage",
     title: "Nos images, chez nous",
     description: [
-      "Un service média auto-hébergé et partagé, conçu pour remplacer les services cloud de stockage d'images externe (ex : Cloudinary) au sein de l’écosystème Mijery.",
+      "Un service média auto-hébergé et partagé, conçu pour remplacer les services cloud de stockage d'images externes comme Cloudinary au sein de l’écosystème Mijery.",
     ],
     highlights: [
       "Héberge et optimise les images des applications Mijery, pour ne plus être dépendant et pour protéger les contenus payants.",
-      "Génére des variantes WebP (320 / 640 / 1080 / 1600 px) en plusieurs tailles, pour servir à chaque écran une image adaptée et plus légère.",
+      "Génère des variantes WebP en plusieurs tailles, pour servir à chaque écran une image adaptée et plus légère.",
     ],
     tech: [
       "Java",

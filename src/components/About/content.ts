@@ -46,9 +46,5 @@ export const aboutContent = {
       label: "Vous investissez ?",
       text: "Mijery ID et Chronicles sont des briques d'infrastructure partagée, sur un marché où presque tout reste à construire.",
     },
-    {
-      label: "Vous souhaitez collaborer ?",
-      text: "Je suis ouverte aux rencontres, aux partenariats et aux idées ambitieuses.",
-    },
   ],
 } as const;
